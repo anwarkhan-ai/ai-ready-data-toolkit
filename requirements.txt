@@ -1,0 +1,11 @@
+# Core dependencies are stdlib-only for the toolkit itself.
+# Optional dependencies for downstream integration:
+
+# Embedding models (uncomment what you need)
+# sentence-transformers>=2.5.0
+# openai>=1.10.0
+# cohere>=5.0.0
+
+# Dev
+pytest>=8.0.0
+ruff>=0.4.0
